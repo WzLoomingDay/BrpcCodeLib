@@ -1,0 +1,2 @@
+lib/libbrpc.a filter=lfs diff=lfs merge=lfs -text
+lib/libbrpc.so filter=lfs diff=lfs merge=lfs -text
